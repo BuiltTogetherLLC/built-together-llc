@@ -2,7 +2,7 @@
 
 Marketing website for Built Together LLC, a veteran owned custom heat-press apparel shop serving customers all over the United States.
 
-The only contact method on this site is email: [office@builttogetherllc.com](mailto:office@builttogetherllc.com).
+Email us: [office@builttogetherllc.com](mailto:office@builttogetherllc.com).
 
 ## Preview
 
