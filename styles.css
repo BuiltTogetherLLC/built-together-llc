@@ -794,3 +794,51 @@ h3 {
     scroll-behavior: auto;
   }
 }
+
+.section-about {
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+.about-inner {
+  max-width: 46rem;
+  text-align: center;
+}
+
+.about-inner h2 {
+  margin-bottom: 1.25rem;
+}
+
+.about-inner p {
+  margin: 0 0 1.05rem;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.about-inner p.about-email {
+  color: var(--ink);
+  font-weight: 600;
+  margin-top: 1.4rem;
+}
+
+.about-email a {
+  text-underline-offset: 0.18em;
+}
+
+.about-inner p.about-tagline {
+  margin: 1.75rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--ink);
+  color: var(--ink);
+  font-family: var(--label);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: clamp(1.15rem, 3.4vw, 1.6rem);
+}
+
+@media (min-width: 720px) {
+  .about-inner p {
+    font-size: 1.15rem;
+  }
+}
