@@ -14,6 +14,7 @@ const include = [
   "og.jpg",
   "robots.txt",
   "sitemap.xml",
+  "CNAME",
   "assets",
   "fonts",
   "public",
