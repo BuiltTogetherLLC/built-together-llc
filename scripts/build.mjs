@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
+import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -20,11 +20,32 @@ const include = [
   "public",
 ];
 
+// Gallery is hidden until there are photos. Its markup stays in index.html between
+// <!-- gallery:start --> and <!-- gallery:end --> markers and is left out of dist/.
+// To bring the gallery back: set SHOW_GALLERY = true.
+const SHOW_GALLERY = false;
+const galleryBlock = /[ \t]*<!--\s*gallery:start[\s\S]*?gallery:end\s*-->\n?/g;
+
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
 
 for (const name of include) {
   cpSync(join(root, name), join(dist, name), { recursive: true });
+}
+
+if (!SHOW_GALLERY) {
+  const indexPath = join(dist, "index.html");
+  const source = readFileSync(indexPath, "utf8");
+  const stripped = source.replace(galleryBlock, "");
+  if (stripped === source) {
+    console.error("Gallery markers not found; check index.html.");
+    process.exit(1);
+  }
+  if (/gallery/i.test(stripped)) {
+    console.error("Gallery reference still present in dist/index.html.");
+    process.exit(1);
+  }
+  writeFileSync(indexPath, stripped);
 }
 
 const phonePattern = /(?:\+?1[\s.-]?)?(?:\(?\d{3}\)?[\s.-]?)\d{3}[\s.-]?\d{4}|\btel:|\bphone\b/i;
