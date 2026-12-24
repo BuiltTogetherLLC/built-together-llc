@@ -16,6 +16,7 @@ const include = [
   "sitemap.xml",
   "assets",
   "fonts",
+  "public",
 ];
 
 rmSync(dist, { recursive: true, force: true });

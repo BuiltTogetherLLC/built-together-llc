@@ -172,8 +172,8 @@ a:hover {
 }
 
 .brand-mark {
-  width: 3.4rem;
-  color: var(--white);
+  width: 3.8rem;
+  height: auto;
   filter: invert(1);
 }
 
@@ -275,7 +275,7 @@ a:hover {
 }
 
 .hero-mark {
-  width: min(16.5rem, 72vw);
+  width: min(22rem, 78vw);
   margin: 0 auto 1.1rem;
   filter: invert(1);
 }
@@ -680,17 +680,9 @@ h3 {
 }
 
 .footer-mark {
-  width: 4.6rem;
+  width: 9.5rem;
   filter: invert(1);
-  margin-bottom: 0.6rem;
-}
-
-.footer-name {
-  font-family: var(--display);
-  font-size: 1.8rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  margin: 0;
+  margin-bottom: 0.75rem;
 }
 
 .footer-tag,

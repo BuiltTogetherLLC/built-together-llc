@@ -29,4 +29,4 @@ This is a static site. After `npm run build`, publish the `dist/` folder to any 
 
 ## Brand files
 
-The BT monogram in `assets/bt-mark.svg` is the site mark. If the original traced logo files are available, replace that SVG and regenerate the favicon from the official mark.
+The official lockup is `assets/bt-logo.svg` (also saved as `public/bt-logo.svg`). The header and favicon use the BT mark cropped from that lockup in `assets/bt-mark.svg`.
