@@ -20,10 +20,11 @@ const include = [
   "public",
 ];
 
-// Gallery is hidden until there are photos. Its markup stays in index.html between
-// <!-- gallery:start --> and <!-- gallery:end --> markers and is left out of dist/.
-// To bring the gallery back: set SHOW_GALLERY = true.
-const SHOW_GALLERY = false;
+// Gallery visibility. The gallery section and its nav link sit in index.html between
+// <!-- gallery:start --> and <!-- gallery:end --> markers.
+// Set SHOW_GALLERY = false to hide the gallery (the markup stays in the source);
+// set it to true to show it again.
+const SHOW_GALLERY = true;
 const galleryBlock = /[ \t]*<!--\s*gallery:start[\s\S]*?gallery:end\s*-->\n?/g;
 
 rmSync(dist, { recursive: true, force: true });

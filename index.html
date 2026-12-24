@@ -71,7 +71,7 @@
         <a href="#what-we-do">What we do</a>
         <a href="#how-it-works">How it works</a>
         <a href="#why-us">Why us</a>
-        <!-- gallery:start (hidden until photos are ready) -->
+        <!-- gallery:start -->
         <a href="#gallery">Gallery</a>
         <!-- gallery:end -->
         <a class="nav-cta" href="#quote">Request a Quote</a>
@@ -209,47 +209,35 @@
       </div>
     </section>
 
-    <!-- gallery:start (hidden until photos are ready; remove the markers and set SHOW_GALLERY in scripts/build.mjs to restore) -->
+    <!-- gallery:start -->
     <section class="section section-gallery" id="gallery" aria-labelledby="gallery-title">
       <div class="wrap">
         <p class="star-rule dark" aria-hidden="true"><span></span><span class="star">★</span><span></span></p>
         <h2 id="gallery-title">Gallery</h2>
-        <p class="section-lead">Photos of finished orders will go here. The tiles below are placeholders, not customer work.</p>
+        <p class="section-lead">A look at finished custom apparel orders we have pressed for our customers.</p>
+
+        <!--
+          GALLERY PHOTOS: one <li> per photo, in the order they should appear.
+          To add a photo:
+            1. Make four copies of it in assets/gallery/: NAME-800.webp, NAME-1600.webp,
+               NAME-800.jpg and NAME-1600.jpg (800 and 1600 pixels wide).
+            2. Copy the <li class="gallery-item"> block below, paste it after the last one,
+               and change NAME, the alt text, the project name and the caption.
+          With one photo it shows as a single centered featured card; with more, the
+          photos line up in a grid automatically.
+        -->
         <ul class="gallery-grid">
-          <li>
-            <figure class="placeholder">
-              <div class="placeholder-art" aria-hidden="true"><span>BT</span></div>
-              <figcaption><strong>Placeholder</strong> T-shirt photo coming soon</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="placeholder">
-              <div class="placeholder-art" aria-hidden="true"><span>BT</span></div>
-              <figcaption><strong>Placeholder</strong> Hoodie photo coming soon</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="placeholder">
-              <div class="placeholder-art" aria-hidden="true"><span>BT</span></div>
-              <figcaption><strong>Placeholder</strong> Hat photo coming soon</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="placeholder">
-              <div class="placeholder-art" aria-hidden="true"><span>BT</span></div>
-              <figcaption><strong>Placeholder</strong> Team order photo coming soon</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="placeholder">
-              <div class="placeholder-art" aria-hidden="true"><span>BT</span></div>
-              <figcaption><strong>Placeholder</strong> Event shirt photo coming soon</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="placeholder">
-              <div class="placeholder-art" aria-hidden="true"><span>BT</span></div>
-              <figcaption><strong>Placeholder</strong> Onesie photo coming soon</figcaption>
+          <li class="gallery-item">
+            <figure class="project-card">
+              <picture>
+                <source type="image/webp" srcset="/assets/gallery/hafele-landscaping-800.webp 800w, /assets/gallery/hafele-landscaping-1600.webp 1600w" sizes="(min-width: 960px) 44rem, (min-width: 720px) 70vw, calc(100vw - 2rem)">
+                <img src="/assets/gallery/hafele-landscaping-1600.jpg" srcset="/assets/gallery/hafele-landscaping-800.jpg 800w, /assets/gallery/hafele-landscaping-1600.jpg 1600w" sizes="(min-width: 960px) 44rem, (min-width: 720px) 70vw, calc(100vw - 2rem)" width="1600" height="1588" alt="Overhead view of a finished Hafele Landscaping &amp; Snow Removal order: folded hi-vis yellow T-shirts with the Hafele logo, a hi-vis yellow beanie with a leather Hafele patch, and charcoal T-shirts with a white Hafele logo, some showing Built Together neck tags." loading="lazy" decoding="async">
+              </picture>
+              <figcaption>
+                <span class="project-kicker">Featured project</span>
+                <strong>Hafele Landscaping &amp; Snow Removal</strong>
+                <span class="project-detail">Hi-vis tees, charcoal tees &amp; patch beanies</span>
+              </figcaption>
             </figure>
           </li>
         </ul>

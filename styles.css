@@ -842,3 +842,58 @@ h3 {
     font-size: 1.15rem;
   }
 }
+
+/* Gallery project cards */
+.project-card {
+  margin: 0;
+  height: 100%;
+  background: var(--white);
+  border: 1px solid var(--ink);
+}
+
+.project-card picture,
+.project-card img {
+  display: block;
+  width: 100%;
+}
+
+.project-card img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #ecebe7;
+}
+
+.project-card figcaption {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1rem 1.1rem 1.15rem;
+  border-top: 1px solid var(--ink);
+}
+
+.project-kicker {
+  font-family: var(--label);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.project-card figcaption strong {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+.project-detail {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* A single photo shows as one centered featured card. */
+.gallery-grid:has(> .gallery-item:only-child) {
+  grid-template-columns: minmax(0, 44rem);
+  justify-content: center;
+}
