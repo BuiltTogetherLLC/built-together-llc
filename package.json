@@ -1,0 +1,10 @@
+{
+  "name": "built-together-llc",
+  "private": true,
+  "description": "Marketing website for Built Together LLC",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1"
+  }
+}
